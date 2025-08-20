@@ -10,8 +10,8 @@ export default function Card (){
     return (
         <div className="max-w-sm mx-auto p-6 bg-white shadow-md rounded-lg">
             <img src="https://i.pravatar.cc/150?img=3" alt="avatar" className="rounded-full w-32 h-32 mx-auto"/>
-            <h2 className="mt-4 text-2xl font-semibold text-gray-800 text-center"> JUAN CUBIDES </h2>
-            <p className="mt-2 text-gray-600 text-center"> Desarrolladora Front End apasionado por lo penes </p>
+            <h2 className="mt-4 text-2xl font-semibold text-gray-800 text-center"> YOSMAN ESPINOSA</h2>
+            <p className="mt-2 text-gray-600 text-center"> Desarrollador Front End apasionado por Toda La parte visual </p>
             <button 
                 onClick={toggletheme}
                 className={`mt-4 px-4 py-2 rounded transition duration-300 
